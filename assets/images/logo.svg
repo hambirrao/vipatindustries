@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none" role="img" aria-label="Vipat Industries emblem">
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+  <path d="M13 14L24 34L35 14" stroke="#111111" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M19 14L24 23.5L29 14" stroke="#c8102e" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="24" cy="37.5" r="2" fill="#c8102e"/>
+</svg>

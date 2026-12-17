@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" fill="none" role="img" aria-label="Vipat Industries curated collection placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f5f0"/>
+      <stop offset="100%" stop-color="#ece8e0"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="600" y1="140" x2="600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#e3ded4" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="840" fill="url(#bg)"/>
+  <g stroke="#d8d2c7" stroke-width="1.5">
+    <line x1="90" y1="120" x2="1110" y2="120"/>
+    <line x1="90" y1="720" x2="1110" y2="720"/>
+    <line x1="160" y1="60" x2="160" y2="780"/>
+    <line x1="1040" y1="60" x2="1040" y2="780"/>
+  </g>
+  <path d="M360 720V370C360 237.452 467.452 130 600 130C732.548 130 840 237.452 840 370V720H360Z" fill="url(#arch)" stroke="#d5cfc3" stroke-width="2"/>
+  <rect x="445" y="455" width="310" height="126" rx="16" fill="#111111"/>
+  <rect x="470" y="418" width="260" height="58" rx="12" fill="#262626"/>
+  <rect x="430" y="485" width="44" height="106" rx="10" fill="#1f1f1f"/>
+  <rect x="726" y="485" width="44" height="106" rx="10" fill="#1f1f1f"/>
+  <line x1="472" y1="581" x2="472" y2="622" stroke="#111111" stroke-width="8" stroke-linecap="round"/>
+  <line x1="728" y1="581" x2="728" y2="622" stroke="#111111" stroke-width="8" stroke-linecap="round"/>
+  <rect x="520" y="622" width="160" height="12" rx="6" fill="#c8102e"/>
+  <circle cx="600" cy="242" r="46" stroke="#c8102e" stroke-width="2.5"/>
+  <path d="M582 228L600 260L618 228" stroke="#111111" stroke-width="3.2" stroke-linecap="square"/>
+  <text x="600" y="688" text-anchor="middle" fill="#555555" font-family="Inter, system-ui, sans-serif" font-size="22" letter-spacing="5">VIPAT INDUSTRIES · CURATED COLLECTION</text>
+</svg>
